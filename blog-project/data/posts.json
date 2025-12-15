@@ -1,0 +1,49 @@
+{
+    "posts": [
+        {
+            "id": "post_693fd20b51e789.98091470",
+            "title": null,
+            "content": null,
+            "author_id": "user_693ec7a08be3f0.44732570",
+            "username": "Saints57",
+            "created_at": "2025-12-15 10:16:59",
+            "media": []
+        },
+        {
+            "id": "post_693fd2217100a7.93924663",
+            "title": null,
+            "content": null,
+            "author_id": "user_693ec7a08be3f0.44732570",
+            "username": "Saints57",
+            "created_at": "2025-12-15 10:17:21",
+            "media": []
+        },
+        {
+            "id": "post_693fdd16156978.45807244",
+            "title": "Первая запись",
+            "content": "Это моя первая запись",
+            "author_id": "user_693ec7a08be3f0.44732570",
+            "username": "Saints57",
+            "created_at": "2025-12-15 11:04:06",
+            "media": []
+        },
+        {
+            "id": "post_693fe1a3a52ab5.25954634",
+            "title": "второй пост",
+            "content": "Второй пост, для проверки",
+            "author_id": "user_693ec7a08be3f0.44732570",
+            "username": "Saints57",
+            "created_at": "2025-12-15 11:23:31",
+            "media": []
+        },
+        {
+            "id": "post_693fe306d571f1.04669008",
+            "title": "fgdfg",
+            "content": "dfgdfgdfgdfgfg",
+            "author_id": "user_693ec7a08be3f0.44732570",
+            "username": "Saints57",
+            "created_at": "2025-12-15 11:29:26",
+            "media": []
+        }
+    ]
+}

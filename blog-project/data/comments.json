@@ -1,0 +1,52 @@
+{
+    "comments": [
+        {
+            "id": "comment_69171c0ff29233.09424895",
+            "post_id": "post_691712a19d1284.84303340",
+            "author_id": "user_691712775a5d49.42575861",
+            "username": "admin",
+            "content": "Мой первый комментарий!",
+            "created_at": "2025-11-14 15:09:51"
+        },
+        {
+            "id": "comment_693fd21aa98e64.36652267",
+            "post_id": "post_693fd20b51e789.98091470",
+            "author_id": "user_693ec7a08be3f0.44732570",
+            "username": "Saints57",
+            "content": "Proverka",
+            "created_at": "2025-12-15 10:17:14"
+        },
+        {
+            "id": "comment_693fdd25a346f1.81116888",
+            "post_id": "post_693fdd16156978.45807244",
+            "author_id": "user_693ec7a08be3f0.44732570",
+            "username": "Saints57",
+            "content": "очень круто!",
+            "created_at": "2025-12-15 11:04:21"
+        },
+        {
+            "id": "comment_693fe1ae61b294.42799898",
+            "post_id": "post_693fe1a3a52ab5.25954634",
+            "author_id": "user_693ec7a08be3f0.44732570",
+            "username": "Saints57",
+            "content": "это круто",
+            "created_at": "2025-12-15 11:23:42"
+        },
+        {
+            "id": "comment_693fe1b87fdf03.22840190",
+            "post_id": "post_693fe1a3a52ab5.25954634",
+            "author_id": "user_693ec7a08be3f0.44732570",
+            "username": "Saints57",
+            "content": "второй коммент",
+            "created_at": "2025-12-15 11:23:52"
+        },
+        {
+            "id": "comment_693fe309df7923.44023504",
+            "post_id": "post_693fe306d571f1.04669008",
+            "author_id": "user_693ec7a08be3f0.44732570",
+            "username": "Saints57",
+            "content": "dfgdfgdfdfg",
+            "created_at": "2025-12-15 11:29:29"
+        }
+    ]
+}
